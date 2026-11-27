@@ -1,0 +1,5 @@
+@"
+data/*.csv -text
+*.jpg binary
+*.npy binary
+"@ | Set-Content .gitattributes -Encoding ascii

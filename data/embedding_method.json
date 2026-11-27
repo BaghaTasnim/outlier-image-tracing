@@ -1,0 +1,1 @@
+{"name": "t-SNE", "description": "t-SNE (perplexity=30, init=pca, random_state=42)", "seed": 42}

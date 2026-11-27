@@ -1,0 +1,19 @@
+{
+  "version": "v1",
+  "seed": 42,
+  "created": "2026-11-27T10:46:16",
+  "n_images": 3000,
+  "embedding_method": "t-SNE",
+  "s3_blur_auc": 0.994,
+  "scenario_counts": {
+    "CTRL/diffuse": 100,
+    "S1/culprit": 30,
+    "S3/culprit": 450
+  },
+  "sha256": {
+    "features.csv": "cab98a37fb007306d0083368492acd2b95a238a8054965b7c46904395bae7607",
+    "ground_truth.csv": "fbade53c2ce079eb5e097fac91cf20078aad43db64d8b5faa84664a4bb12e226",
+    "metadata.csv": "0d94d97500f2eeb7303c0d170616c5502e2f4801b28586b4f8f9232a30457244",
+    "sample.csv": "96fe68f95d8aa3ee1c25ed85572ce7984cb6dfe3f9b553767e5407d116ce6ca8"
+  }
+}
