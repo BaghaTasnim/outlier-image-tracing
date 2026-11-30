@@ -5,3 +5,4 @@ data/raw/
 data/originals/
 data/embeddings_512.npy
 .streamlit/
+

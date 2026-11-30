@@ -1,5 +1,4 @@
-@"
-data/*.csv -text
+data/*.csv text eol=lf
 *.jpg binary
 *.npy binary
-"@ | Set-Content .gitattributes -Encoding ascii
+~$*

@@ -1,19 +1,5 @@
-# Python 3.12 (testé avec 3.12.4)
-# Versions minimales. Versions observées sur la machine de développement (Windows) :
-#   numpy 2.5.5, pillow 13.0.0, scikit-learn 1.9.1, scipy 1.18.1, matplotlib 3.11.2
-# Pour figer les versions exactes de votre environnement : pip freeze > requirements-lock.txt
-
-numpy>=2.0
-pandas>=2.2
-pillow>=10.0
-
-# Étape 7 : embedding (ResNet-18 pré-entraîné + t-SNE)
-torch>=2.2
-torchvision>=0.17
-scikit-learn>=1.4
-
-# Contrôle visuel de l'embedding (05_plot_embedding.py)
-matplotlib>=3.8
-
-# Tests automatiques (python -m pytest tests -v)
-pytest>=8.0
+streamlit>=1.40
+plotly>=5.20
+numpy
+pandas
+pillow
